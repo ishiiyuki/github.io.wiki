@@ -20,7 +20,7 @@
 * DMM VR Labでゲームのクライアント側とPhotonをつかったネットワークとバックエンド開発のサポート。
 * 小規模アプリのディレクションやってました。
 # どんなことやってきた？
-https://github.com/ishiiyuki/github.io/wiki/簡易履歴
+https://github.com/ishiiyuki/github.io/wiki/Career
 
 
 
