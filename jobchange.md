@@ -9,7 +9,7 @@
 * 正規雇用で探しています。
 * 東京勤務希望
 * 希望年収: 550万円前後〜
-* 転職時期: 2020/1月から
+* 転職時期: 2020/1月20日から
 ## 自己紹介
 * 石井　佑樹 / Ishii Yuki
 * 1986/7/19 33歳
@@ -77,5 +77,5 @@ https://github.com/ishiiyuki/github.io/wiki/Career
 * 興味持っていただけたら幸いです
 
 ## 書類系
-[履歴書](https://1drv.ms/b/s!Ao0VyKo8OKdSnGUfpIVQHE8T0iNJ?e=c1TpVZ)
-[経歴書](https://1drv.ms/b/s!Ao0VyKo8OKdSnGSPA09KZ5QuB76C)
+[履歴書](https://drive.google.com/open?id=1al-Qs8N-PCMMv0d6s_kaF4nKR7r8w0B_)
+[経歴書](https://drive.google.com/open?id=1IbmslPc5guxcBDdycIiDB7JoYiUILBJJ)
