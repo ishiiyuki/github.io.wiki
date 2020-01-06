@@ -77,5 +77,5 @@ https://github.com/ishiiyuki/github.io/wiki/Career
 * 興味持っていただけたら幸いです
 
 ## 書類系
-[履歴書](https://drive.google.com/open?id=1al-Qs8N-PCMMv0d6s_kaF4nKR7r8w0B_)
-[経歴書](https://drive.google.com/open?id=1IbmslPc5guxcBDdycIiDB7JoYiUILBJJ)
+[履歴書]()
+[経歴書]()
