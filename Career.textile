@@ -20,6 +20,7 @@ VRゲーム「BOWMAN」
 （クライアント側　Photonでのマルチプレイ対応）
 
 
+
 ゲーム以外
 「OcumaRion」「マルミエ360VR」
 KCRW　Radio（iOS,Android両方)
@@ -30,6 +31,8 @@ KCRW　VR（iOS & Android）
 （Laravel、UIの修正）
 会社採用管理サイトの改修
 （サーバー構築、cakephp2）
+GuruVR「VR動画を使った教育、研修系アプリ」
+（Androidネイティブ側、クライアントのカメラ制御）
 
 ・スマートフォンアプリは個人でも多数開発してました。
 （箱庭さん）
