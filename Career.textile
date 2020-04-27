@@ -20,7 +20,6 @@ VRゲーム「BOWMAN」
 （クライアント側　Photonでのマルチプレイ対応）
 
 
-
 ゲーム以外
 「OcumaRion」「マルミエ360VR」
 KCRW　Radio（iOS,Android両方)
@@ -33,6 +32,15 @@ KCRW　VR（iOS & Android）
 （サーバー構築、cakephp2）
 GuruVR「VR動画を使った教育、研修系アプリ」
 （Androidネイティブ側、クライアントのカメラ制御）
+
+仮想商店街「Conata」
+Unity側全般
+ライティング調整、リファクタリングや軽量化全般
+VRMを使ったユーザーアバターの制御
+VRoid製のVRM対応の着せかえシステムを担当
+デモでVR、WebVR対応も担当してます
+
+
 
 ・スマートフォンアプリは個人でも多数開発してました。
 （箱庭さん）
