@@ -33,35 +33,25 @@ KCRW　VR（iOS & Android）
 GuruVR「VR動画を使った教育、研修系アプリ」
 （Androidネイティブ側、クライアントのカメラ制御）
 
-仮想商店街「Conata」
+・仮想商店街「Conata」
 Unity側全般
 ライティング調整、リファクタリングや軽量化全般
 VRMを使ったユーザーアバターの制御
 VRoid製のVRM対応の着せかえシステムを担当
 デモでVR、WebVR対応も担当してます
 
+インディー、同人作品
+・アダルトVRゲーム「なないちゃんとあぞぼっ」シリーズ
+モデル制御、Steam対応、モバイル対応時の軽量化
 
-
-・スマートフォンアプリは個人でも多数開発してました。
-（箱庭さん）
-・同人で作詞、ゲームの演出、スクリプトなどの
-・プランナーとしても３つのゲーム開発に携わっています。
-
-その他
-夏コミのイベント手伝ったり
-・まじかるすいーとプリズム・ナナ
-
-■近状
-社内開発中ソーシャルゲーム
-サーバーサイド構築（AWS）
-
-
+・アダルトVRアプリ「VR腹筋ローラー」
+開発全般
 
 
 
 専門分野
 ・開発言語等
-　C、C＋＋、C＃、Lua、Objectve-C,Swift,JavaScript、PHP、Python、Squirrel、androidJAVA、Swift、GLSL,DirectX
+　C、C＋＋、C＃、Lua、Objectve-C,Swift,JavaScript、PHP、Pytho、androidJAVA、Swift、GLSL,DirectX
 ・ゲームエンジン、フレームワーク
 Unity 、UE4、Godot、吉里吉里系
 Cocos-2dx、cakePHP、fuelphp
